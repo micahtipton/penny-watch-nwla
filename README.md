@@ -65,6 +65,28 @@ The workflow distinguishes `source_unconfigured`, `no_prices`, `partial`, `parti
 
 The Monday list is sorted Bossier City first. In-store verification notes are stored only on the device/browser where they are entered; they do **not** synchronize to GitHub. You can download checklist CSVs for offline use.
 
+## SerpApi Home Depot pricing (primary provider)
+
+Penny Watch now uses [SerpApi's Home Depot API](https://serpapi.com/home-depot-search-api) as its primary online price source. Direct Home Depot GraphQL requests are disabled in GitHub Actions after repeated HTTP 206 / generic gateway errors. The older site is not connected.
+
+### One-time free account setup
+
+1. Register for SerpApi's **Free, $0 plan**, currently 250 searches per month. Avoid paid upgrades or automatic early renewal.
+2. Visit [SerpApi's key management page](https://serpapi.com/manage-api-key) and copy your API key.
+3. In this GitHub repo, choose **Settings → Secrets and variables → Actions → New repository secret**.
+4. Name the secret **SERPAPI_API_KEY**, paste your private value, and save. **Never paste your key into chat or commit it to GitHub files.**
+5. To test immediately, use **Actions → Penny Watch - Scan and Publish → Run workflow**. Otherwise the workflow checks at 5 AM and 1 PM Central.
+
+When the key is absent, the integration reports **not_configured** without making SerpApi searches. The public website and independent Penny Recon community feed continue running.
+
+### Free budget and coverage limitations
+
+The job makes one rotating product search in each of three stores twice daily (six searches), plus one regional exact-SKU lookup on the 5 AM run. Seven requests per day is a maximum of **217 in a 31-day month**, versus 250 free monthly. The collector caps attempted requests at 230 per calendar month and checks the SerpApi Account API's reported remaining credits before collecting. The Account API call is free. It refuses to use a paid plan or spend the last ten available credits. Failed requests still reserve budget.
+
+Search results usually include up to 24 listings per request; this is a **small sample**, not all local inventory. The Online Price Discovery tab identifies listings by **Internet product number** and the named store. Such listing prices are not register-confirmed penny prices. Only results containing a separately identified Store SKU number enter the exact-SKU historical price archive; rotating product API lookups also verify the returned SKU against the requested SKU.
+
+Prices may be cached or differ from physical checkout. Store/engine mismatches and incomplete product identifiers are rejected rather than guessed. Actual live collection requires a SerpApi key and a successful first authorized request; simulated tests do not prove current Home Depot store pricing.
+
 ## Automatic store-specific online checks (new)
 
 The workflow automatically attempts **bounded Home Depot online storefront checks** at 5:00 AM and 1:00 PM America/Chicago for three selected stores: **0364 Bossier City**, **0356 Bert Kouns**, **0381 West Shreveport**. It checks a rotating sample of product categories/brand keywords (default maximum **9 requests across three stores per run**) and selected community SKU leads. It does not scan the entire product catalog on each run.
