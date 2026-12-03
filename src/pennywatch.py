@@ -170,6 +170,8 @@ def collect(run):
   print('SERPAPI PRICE CHECK: '+json.dumps(serp_result))
   if serp_result['status'] in ('partial','account_unavailable','budget_exhausted'):
    errors.append('SerpApi '+serp_result['status']+'; exact store observations incomplete')
+ except ModuleNotFoundError:
+  pass  # Standalone archive remains valid without optional provider adapter.
  except Exception as e:
   errors.append('SerpApi integration '+type(e).__name__)
  # Bounded three-store online storefront check. Stops on HTTP refusal.
