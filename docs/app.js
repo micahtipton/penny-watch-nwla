@@ -9,7 +9,7 @@ const table=(heads,rows)=>rows.length?'<div class="table-wrap"><table class="tab
 let state={},filter='',tab='overview';
 const filtered=xs=>(xs||[]).filter(x=>!filter||x.store_id===filter);
 function alertText(message,warning=false){let el=$('#notice');el.hidden=!message;el.innerHTML=message?(warning?'Warning: ':'Note: ')+safe(message):'';}
-function switchTab(target){if(!document.getElementById(target))return;tab=target;document.querySelectorAll('.tab-page').forEach(e=>e.hidden=e.id!==target);document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.tab===target));$('#pageTitle').textContent=({overview:'Overview',clearance:'Clearance',leads:'Penny Leads',community:'Free Source Reports',monday:'Monday Checklist',history:'Scan History',sources:'Sources & Health'})[target]||target;window.scrollTo(0,0)}
+function switchTab(target){if(!document.getElementById(target))return;tab=target;document.querySelectorAll('.tab-page').forEach(e=>e.hidden=e.id!==target);document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.tab===target));$('#pageTitle').textContent=({overview:'Overview',clearance:'Clearance',leads:'Penny Leads',community:'Free Source Reports',serpapi:'Online Price Discovery',monday:'Monday Checklist',history:'Scan History',sources:'Sources & Health'})[target]||target;window.scrollTo(0,0)}
 const rowLink=r=>'<button class="text-btn show-history" data-sku="'+safe(r.sku)+'" data-store="'+safe(r.store_id)+'">History</button>';
 const priceRows=r=>['<b>'+safe(STORES[r.store_id]||r.store_id)+'</b><small> · '+safe(r.sku)+'</small>',safe(r.name),money(r.price),r.drop_pct==null?'—':safe(r.drop_pct)+'%',safe(r.score??0)+'/100',safe(r.confidence||'Unknown'),url(r.source_url),rowLink(r)];
 function readChecks(){try{return JSON.parse(localStorage.getItem('penny_watch_checks')||'[]')}catch{return []}}
@@ -54,6 +54,7 @@ function render(){
  $('#comparisonsTable').innerHTML=table(['SKU','Product','Retailer','Total','Home Depot','Link'],leads.flatMap(r=>(r.offers||[]).map(o=>[safe(r.sku),safe(r.name),safe(o.retailer),money(o.total),money(r.price),url(o.source_url,'Compare')])));
  renderChecks();
  renderCommunity();
+ renderSerpApi();
  if(last?.errors)alertText('Collection errors: '+String(last.errors),true);
  else if(!last)alertText('No real collection recorded. This page does not contain confirmed Home Depot inventory.');
  else if(last.status!=='complete_tracked_scope')alertText('Last run status: '+last.status+'. Full inventory coverage is NOT established.',true);
@@ -154,3 +155,20 @@ function renderCommunity(){
 $('#communitySearch').oninput=renderCommunity;
 $('#communityRegion').onchange=renderCommunity;
 $('#exportCommunity').onclick=()=>location.href='./data/community-leads.csv';
+
+function renderSerpApi(){
+ const meta=state.serpapi_status||{};
+ const summary=$('#serpapiSummary');
+ if(summary)summary.innerHTML='<p><b>Connection:</b> '+safe(meta.state||'not_configured')+
+  ' · <b>This month:</b> '+safe(meta.month_used||0)+' / '+safe(meta.monthly_cap||230)+
+  ' reserved requests · <b>Last check:</b> '+safe(ts(meta.checked_at))+
+  '</p><p class="footnote">Search listings identify Internet products; they are not verified shelf or checkout prices.</p>';
+ let data=(state.serpapi_discovery||[]).filter(x=>!filter||x.store===filter).slice(0,500);
+ $('#serpapiTable').innerHTML=table(['Store','Internet #','Product','Online price','Regular','Markdown','Last seen','Product'],data.map(x=>[
+  safe(STORES[x.store]||x.store),safe(x.internet_id),safe(x.title),
+  money(x.price),money(x.regular),x.drop_pct==null?'—':safe(x.drop_pct)+'%',ts(x.at),url(x.url,'Home Depot')
+ ]));
+ $('#serpapiRequests').innerHTML=table(['Store','Search / SKU','Time','Status','Rows','Details'],(state.serpapi_requests||[]).slice(0,30).map(x=>[
+  safe(x.store),safe(x.engine)+' · '+safe(x.query),ts(x.at),safe(x.status),safe(x.rows),safe(x.error||'—')
+ ]));
+}
