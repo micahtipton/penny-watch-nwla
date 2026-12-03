@@ -163,10 +163,19 @@ def collect(run):
   pass  # Keep the standalone collector valid without optional free-source module.
  except Exception as e:
   errors.append('community integration: '+str(e)[:140])
+ # SerpApi is the primary, free-budgeted online price provider.
+ try:
+  import serpapi_prices as serp
+  serp_result=serp.run(cx,run)
+  print('SERPAPI PRICE CHECK: '+json.dumps(serp_result))
+  if serp_result['status'] in ('partial','account_unavailable','budget_exhausted'):
+   errors.append('SerpApi '+serp_result['status']+'; exact store observations incomplete')
+ except Exception as e:
+  errors.append('SerpApi integration '+type(e).__name__)
  # Bounded three-store online storefront check. Stops on HTTP refusal.
  try:
   import hd_live
-  hd_live_result=hd_live.scan(cx,run)
+  hd_live_result=hd_live.scan(cx,run) if os.environ.get('PW_HD_ENABLED')=='1' else {'status':'disabled','stores':{},'saved':0}
   print('HD ONLINE PRICE CHECK: '+json.dumps(hd_live_result))
   if hd_live_result['status'] in ('partial','cooldown','no_price_data'):
    statuses={st:info.get('status','unknown') for st,info in hd_live_result.get('stores',{}).items()}
@@ -247,6 +256,11 @@ def build():
    pass
  except Exception as e:
   payload['free_sources_error']=str(e)[:240]
+ try:
+  import serpapi_prices as serp
+  serp.dashboard(cx,payload)
+ except Exception as e:
+  payload['serpapi_error']=type(e).__name__
  (DOCS/'data'/'dashboard.json').write_text(json.dumps(payload,ensure_ascii=False,default=str))
  writecsv(DOCS/'data'/'current-prices.csv',['store','sku','name','price','drop_pct','source'],[(x['store_id'],x['sku'],x['name'],x['price'],x['drop_pct'],x['source_url']) for x in leads])
  writecsv(DOCS/'data'/'penny-leads.csv',['store','sku','name','price','confidence','reports','source'],[(x['store_id'],x['sku'],x['name'],x['price'],x['confidence'],x['report_count'],x['source_url']) for x in leads if x['report_count']])
