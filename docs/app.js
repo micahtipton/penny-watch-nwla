@@ -159,10 +159,10 @@ $('#exportCommunity').onclick=()=>location.href='./data/community-leads.csv';
 function renderSerpApi(){
  const meta=state.serpapi_status||{};
  const summary=$('#serpapiSummary');
- if(summary)summary.innerHTML='<p><b>Connection:</b> '+safe(meta.state||'not_configured')+
+ if(summary)summary.innerHTML='<p><b>Connection:</b> '+safe((meta.state||'not_configured')==='not_configured'?'API key not connected':(meta.state||'unknown'))+
   ' · <b>This month:</b> '+safe(meta.month_used||0)+' / '+safe(meta.monthly_cap||230)+
   ' reserved requests · <b>Last check:</b> '+safe(ts(meta.checked_at))+
-  '</p><p class="footnote">Search listings identify Internet products; they are not verified shelf or checkout prices.</p>';
+  '</p><p class="footnote">Search listings identify Internet products; they are not verified shelf or checkout prices. Setup: save a free SerpApi key in the GitHub Actions secret SERPAPI_API_KEY. Never paste keys into this website or chat.</p>';
  let data=(state.serpapi_discovery||[]).filter(x=>!filter||x.store===filter).slice(0,500);
  $('#serpapiTable').innerHTML=table(['Store','Internet #','Product','Online price','Regular','Markdown','Last seen','Product'],data.map(x=>[
   safe(STORES[x.store]||x.store),safe(x.internet_id),safe(x.title),
