@@ -1,17 +1,17 @@
 source,sku,name,brand,reported_at,reported_aggregate,reported_sources,LA_reports,nearby_reports,tier,priority_score,source_url
 Penny Recon,1006423739,Hazel Heights 24 in. 3-Light Black Rustic Farmhouse Bathroom Vanity Light,Home Decorators Collection,2026-12-15T07:24:14.841000+00:00,38,1,2,6,active,34.0,https://www.pennyrecon.com/item/1006423739/
-Penny Recon,168674,800 lb. Capacity D-Handle Hand Truck,Milwaukee,2026-12-14T16:37:33.962000+00:00,186,1,1,33,active,29.1,https://www.pennyrecon.com/item/168674/
-Penny Recon,1006374596,12000 Lumens/6000 Lumens Portable LED Work Light,Husky,2026-12-15T22:48:03.342000+00:00,68,1,1,7,active,28.6,https://www.pennyrecon.com/item/1006374596/
+Penny Recon,168674,800 lb. Capacity D-Handle Hand Truck,Milwaukee,2026-12-14T16:37:33.962000+00:00,186,1,1,33,active,29.0,https://www.pennyrecon.com/item/168674/
+Penny Recon,1006374596,12000 Lumens/6000 Lumens Portable LED Work Light,Husky,2026-12-15T22:48:03.342000+00:00,68,1,1,7,active,28.5,https://www.pennyrecon.com/item/1006374596/
 Penny Recon,527997,Instant-Read Grill Thermometer,Weber,2026-11-19T00:48:31.519000+00:00,14,1,2,2,fading,24.0,https://www.pennyrecon.com/item/527997/
-Penny Recon,1008626687,Z320R 42 in. 21.5 HP Dual Hydrostatic Gas V-Twin Zero Turn Riding Lawn Mower,John Deere,2026-12-16T06:02:44.116000+00:00,51,1,1,4,active,21.1,https://www.pennyrecon.com/item/1008626687/
-Penny Recon,1007712596,Packout 19.5 in. W x 14.7 in. H x 14.5 in. D Cabinet in Red (1-Piece),Milwaukee,2026-12-14T10:34:53.496000+00:00,121,1,0,17,active,21.1,https://www.pennyrecon.com/item/1007712596/
+Penny Recon,1008626687,Z320R 42 in. 21.5 HP Dual Hydrostatic Gas V-Twin Zero Turn Riding Lawn Mower,John Deere,2026-12-16T06:02:44.116000+00:00,51,1,1,4,active,21.0,https://www.pennyrecon.com/item/1008626687/
+Penny Recon,1007712596,Packout 19.5 in. W x 14.7 in. H x 14.5 in. D Cabinet in Red (1-Piece),Milwaukee,2026-12-14T10:34:53.496000+00:00,121,1,0,17,active,21.0,https://www.pennyrecon.com/item/1007712596/
 Penny Recon,1010362919,20-32 AWG Low Voltage Wire Stripper/Cutter with Dipped Grip,Milwaukee,2026-12-09T23:21:54.514000+00:00,40,1,1,4,fading,21.0,https://www.pennyrecon.com/item/1010362919/
 Penny Recon,1008625777,ONE+ 18V Cordless 6 Gal. Wet Dry Vacuum (Tool Only),RYOBI,2026-10-28T14:54:58.614000+00:00,59,1,0,7,stale,20.5,https://www.pennyrecon.com/item/1008625777/
 Penny Recon,1005706244,Large Polyurethane Grip Work Gloves (4-Pack),FIRM GRIP,2026-09-20T16:02:37.767000+00:00,11,1,1,2,stale,16.0,https://www.pennyrecon.com/item/1005706244/
 Penny Recon,277533,"25 ft. 14/3 Medium Duty Indoor/Outdoor Extension Cord, Red/Black",Husky,2026-12-05T00:52:54.283000+00:00,32,1,0,5,fading,15.5,https://www.pennyrecon.com/item/277533/
 Penny Recon,1015012879,ONE+ 18V Cordless 4 in. Clamp Fan Tools Only (2-Pack),RYOBI,2026-10-15T16:47:11.665000+00:00,30,1,0,5,stale,15.5,https://www.pennyrecon.com/item/1015012879/
 Penny Recon,1008778891,Maxfit Modular 3/8 in. Drive Right Angle Attachment,DEWALT,2026-11-30T19:38:40.234000+00:00,35,1,0,4,fading,13.0,https://www.pennyrecon.com/item/1008778891/
-Penny Recon,1009872069,Conyer 20 in. Indoor/Wet Outdoor 3-Speed Anywhere Fan Silver with Convenient Hanging Hook,Hampton Bay,2026-11-11T20:44:45.844000+00:00,11,1,0,4,fading,13.0,https://www.pennyrecon.com/item/1009872069/
+Penny Recon,1009872069,Conyer 20 in. Indoor/Wet Outdoor 3-Speed Anywhere Fan Silver with Convenient Hanging Hook,Hampton Bay,2026-11-11T20:44:45.844000+00:00,11,1,0,4,stale,13.0,https://www.pennyrecon.com/item/1009872069/
 Penny Recon,1014499259,3300 PSI 2.4 GPM Cold Water Gas Pressure Washer with 212cc Carb Compliant Engine,RYOBI,2026-09-03T04:02:54.829000+00:00,24,1,0,4,stale,13.0,https://www.pennyrecon.com/item/1014499259/
 Penny Recon,1010861870,Gorilla Floor Protection Gorilla Outdoor Clear Sleeve Rect Small Pads,Gorilla Floor Protection,2026-12-11T11:09:39.967000+00:00,9,1,1,0,fading,11.0,https://www.pennyrecon.com/item/1010861870/
 Penny Recon,1005199732,"Easton 14 in. 1-Light Black Barn Hardwired Outdoor Wall Light Lantern Sconce with Steel Shade, with No Bulb Included",Hampton Bay,2026-12-09T23:39:55.695000+00:00,1,1,1,0,fading,11.0,https://www.pennyrecon.com/item/1005199732/
@@ -57,7 +57,7 @@ Penny Recon,1005768829,Chelwood 13 in. Chrome Selectable LED Flush Mount,Hampton
 Penny Recon,1007611758,19 in. Outdoor Stainless Steel Wood Burning Black Matte Low Smoke Fire Pit,Hampton Bay,2026-12-14T02:18:19.315000+00:00,1,1,0,1,active,5.5,https://www.pennyrecon.com/item/1007611758/
 Penny Recon,1005138294,BBQ Oak Blend All-Natural Wood Grilling Pellets (20 lb. Bag),Unbranded,2026-12-14T01:12:59.330000+00:00,2,1,0,1,active,5.5,https://www.pennyrecon.com/item/1005138294/
 Penny Recon,1014896259,Paige Semi Professional Single Handle Pull-Down Kitchen Faucet with Rotatable Spray Head in Stainless Steel,Glacier Bay,2026-12-13T19:24:24.069000+00:00,11,1,0,1,active,5.5,https://www.pennyrecon.com/item/1014896259/
-Penny Recon,1008139552,"15 Amp Single Outlet GFCI Adapter, 3-Prong Grounded GFCI Adapter Plug, for Indoor Use with Auto Reset, Yellow",ELEGRP,2026-12-12T14:58:43.321000+00:00,3,1,0,1,active,5.5,https://www.pennyrecon.com/item/1008139552/
+Penny Recon,1008139552,"15 Amp Single Outlet GFCI Adapter, 3-Prong Grounded GFCI Adapter Plug, for Indoor Use with Auto Reset, Yellow",ELEGRP,2026-12-12T14:58:43.321000+00:00,3,1,0,1,fading,5.5,https://www.pennyrecon.com/item/1008139552/
 Penny Recon,1000548241,25 lb. Pull Reversible Blue Magnetic Hook,Master Magnet,2026-12-11T11:09:40.346000+00:00,2,1,0,1,fading,5.5,https://www.pennyrecon.com/item/1000548241/
 Penny Recon,1010359001,8 oz. Lodge Seasoning Spray,Unknown,2026-12-11T11:09:39.819000+00:00,3,1,0,1,fading,5.5,https://www.pennyrecon.com/item/1010359001/
 Penny Recon,1007473601,ONE+ HP 18V Cordless Pet Stick Vacuum Cleaner Kit with 4.0 Ah HIGH PERFORMANCE Battery and Charger,RYOBI,2026-12-10T13:47:48.596000+00:00,36,1,0,1,fading,5.5,https://www.pennyrecon.com/item/1007473601/
@@ -128,8 +128,8 @@ Penny Recon,1008832285,33 in. Drop-In 50/50 Double Bowl 20 Gauge Stainless Steel
 Penny Recon,1010815584,Lassen 33 in. Drop-in Double Bowl Granite Composite Kitchen Sink in Matte Black,KOHLER,2026-12-13T22:01:43.925000+00:00,1,1,0,0,active,3.0,https://www.pennyrecon.com/item/1010815584/
 Penny Recon,1006423742,Havelock 22.7 in. 1-Light Chrome Integrated LED Bathroom Vanity Light Bar with Clear Seedy Glass,Hampton Bay,2026-12-13T18:58:01.710000+00:00,8,1,0,0,active,3.0,https://www.pennyrecon.com/item/1006423742/
 Penny Recon,1001537917,Grill Topper,Nexgrill,2026-12-13T14:27:53.527000+00:00,1,1,0,0,active,3.0,https://www.pennyrecon.com/item/1001537917/
-Penny Recon,1011007014,"80 CFM Ceiling/Wall Mount Easy Roomside Installation Bathroom/Bath Exhaust Fan with 5 Level LED Lighting, ENERGY STAR",ReVent,2026-12-12T22:44:12.763000+00:00,1,1,0,0,active,3.0,https://www.pennyrecon.com/item/1011007014/
-Penny Recon,1005819980,Ester 54 in. White Color Changing Integrated LED Indoor/Outdoor Matte Black Ceiling Fan with Light Kit and Remote,Home Decorators Collection,2026-12-12T15:07:36.532000+00:00,1,1,0,0,active,3.0,https://www.pennyrecon.com/item/1005819980/
+Penny Recon,1011007014,"80 CFM Ceiling/Wall Mount Easy Roomside Installation Bathroom/Bath Exhaust Fan with 5 Level LED Lighting, ENERGY STAR",ReVent,2026-12-12T22:44:12.763000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1011007014/
+Penny Recon,1005819980,Ester 54 in. White Color Changing Integrated LED Indoor/Outdoor Matte Black Ceiling Fan with Light Kit and Remote,Home Decorators Collection,2026-12-12T15:07:36.532000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1005819980/
 Penny Recon,1012234028,"Pro-Pad Sanding Sponge 2.88 in. x 4 in. x.5 in. Coarse, 150 Grit (9 Pack)",3M,2026-12-12T03:05:50.392000+00:00,2,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1012234028/
 Penny Recon,103256,Home Decorators Collection Port Oxford 8.12 in. 1-Light Oil-Rubbed Chestnut Hardwired Outdoor Wall Light Lantern Sconce with No Bulb Included,$undefined,2026-12-12T03:03:30.088000+00:00,3,1,0,0,fading,3.0,https://www.pennyrecon.com/item/103256/
 Penny Recon,995999,2 in. Black Rubber and Brass Hooded Ball Swivel Stem Caster with 80 lb. Load Rating,Everbilt,2026-12-11T11:09:40.195000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/995999/
@@ -231,21 +231,21 @@ Penny Recon,1004295981,Smart Lighting Black Motion Activated Outdoor Integrated 
 Penny Recon,1012740834,Highland Lake 12 MIL x 7 in. W x 48 in. L Waterproof Click Lock Luxury Vinyl Plank Flooring (23.77 sq. ft./Case),Home Decorators Collection,2026-11-13T04:15:51.575000+00:00,2,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1012740834/
 Penny Recon,1001537658,Stainless Steel Tube Burner,Universal,2026-11-13T01:27:21.520000+00:00,2,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1001537658/
 Penny Recon,1009749974,BBQ Daddy Bristle Free Grill Scrubber Refill,Scrub Daddy,2026-11-13T01:27:21.305000+00:00,2,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1009749974/
-Penny Recon,1003329979,Affinity Elongated Soft Close Plastic Closed Front Toilet Seat in Bone Never Loosens and Removes for Easy Cleaning,BEMIS,2026-11-12T06:50:11.475000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1003329979/
-Penny Recon,966699,Replacement Inner Tube with Leak Stopper for Wheelbarrow Tires with 6 in. Rim,Powercare,2026-11-12T05:02:41.656000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/966699/
-Penny Recon,967224,Replacement Inner Tube with Leak Stopper for Wheelbarrow Tires with 8 in. Rim,Powercare,2026-11-12T05:02:41.454000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/967224/
-Penny Recon,1010656056,"Air Filter for Toro TimeCutter Mowers, Replaces OEM numbers 127-9252,136-7806",Powercare,2026-11-11T20:35:10.133000+00:00,2,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1010656056/
-Penny Recon,884133,Air Filter Upgrade Kit for Classic Sprint Quattro Q45 and 300 through 550 Series Engines,Briggs & Stratton,2026-11-11T20:35:09.682000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/884133/
-Penny Recon,1001537757,Grill Tool Set with Stainless Steel Handles (8 Piece),Nexgrill,2026-11-11T20:35:09.480000+00:00,5,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1001537757/
-Penny Recon,1010352078,"Universal Power Rake for 21 in., 22 in. and 23 in. Walk-Behind Mowers",Powercare,2026-11-11T20:35:09.105000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1010352078/
-Penny Recon,1008120626,Safeguard Plush Grey 36 in. x 60 in. Commercial Mat,TrafficMaster,2026-11-11T20:30:05.503000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1008120626/
-Penny Recon,1003898766,Toledo Grey 36 in. x 48 in. Commercial Floor Mat,TrafficMaster,2026-11-11T20:30:05.028000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1003898766/
-Penny Recon,372856,3/4 in. NR3XL Pressure Reducing Valve Single Union Female x Female NPT Connection Lead Free,Wilkins,2026-11-11T20:23:20.855000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/372856/
-Penny Recon,1012138078,Honeycomb Black 35.5 in. x 46.75 in. Recycled Rubber Non-Slip Indoor Outdoor Commercial Floor Mat,TrafficMaster,2026-11-11T20:23:20.597000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1012138078/
-Penny Recon,1010327691,"Air Filter for Briggs and Stratton, John Deere Engines, Replaces OEM Numbers 593240, 792105, GY21057, MIU11515",Powercare,2026-11-11T20:23:20.365000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1010327691/
-Penny Recon,1005649564,300 ft. Tan 24/4 Solid CU CAT5e CMR-CMX Indoor/Outdoor Data Cable,Southwire,2026-11-11T20:23:20.067000+00:00,1,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1005649564/
-Penny Recon,560520,5 ft. x 3/4 in. Sticky Back Tape,VELCRO,2026-11-11T20:17:01.207000+00:00,2,1,0,0,fading,3.0,https://www.pennyrecon.com/item/560520/
-Penny Recon,1012697621,Lina Ridge Oak 12 MIL x 7 in. W x 48 in. L Waterproof Click Lock Luxury Vinyl Plank Flooring (23.8 sq. ft./Case),Home Decorators Collection,2026-11-11T13:56:48.356000+00:00,2,1,0,0,fading,3.0,https://www.pennyrecon.com/item/1012697621/
+Penny Recon,1003329979,Affinity Elongated Soft Close Plastic Closed Front Toilet Seat in Bone Never Loosens and Removes for Easy Cleaning,BEMIS,2026-11-12T06:50:11.475000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1003329979/
+Penny Recon,966699,Replacement Inner Tube with Leak Stopper for Wheelbarrow Tires with 6 in. Rim,Powercare,2026-11-12T05:02:41.656000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/966699/
+Penny Recon,967224,Replacement Inner Tube with Leak Stopper for Wheelbarrow Tires with 8 in. Rim,Powercare,2026-11-12T05:02:41.454000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/967224/
+Penny Recon,1010656056,"Air Filter for Toro TimeCutter Mowers, Replaces OEM numbers 127-9252,136-7806",Powercare,2026-11-11T20:35:10.133000+00:00,2,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1010656056/
+Penny Recon,884133,Air Filter Upgrade Kit for Classic Sprint Quattro Q45 and 300 through 550 Series Engines,Briggs & Stratton,2026-11-11T20:35:09.682000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/884133/
+Penny Recon,1001537757,Grill Tool Set with Stainless Steel Handles (8 Piece),Nexgrill,2026-11-11T20:35:09.480000+00:00,5,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1001537757/
+Penny Recon,1010352078,"Universal Power Rake for 21 in., 22 in. and 23 in. Walk-Behind Mowers",Powercare,2026-11-11T20:35:09.105000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1010352078/
+Penny Recon,1008120626,Safeguard Plush Grey 36 in. x 60 in. Commercial Mat,TrafficMaster,2026-11-11T20:30:05.503000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1008120626/
+Penny Recon,1003898766,Toledo Grey 36 in. x 48 in. Commercial Floor Mat,TrafficMaster,2026-11-11T20:30:05.028000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1003898766/
+Penny Recon,372856,3/4 in. NR3XL Pressure Reducing Valve Single Union Female x Female NPT Connection Lead Free,Wilkins,2026-11-11T20:23:20.855000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/372856/
+Penny Recon,1012138078,Honeycomb Black 35.5 in. x 46.75 in. Recycled Rubber Non-Slip Indoor Outdoor Commercial Floor Mat,TrafficMaster,2026-11-11T20:23:20.597000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1012138078/
+Penny Recon,1010327691,"Air Filter for Briggs and Stratton, John Deere Engines, Replaces OEM Numbers 593240, 792105, GY21057, MIU11515",Powercare,2026-11-11T20:23:20.365000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1010327691/
+Penny Recon,1005649564,300 ft. Tan 24/4 Solid CU CAT5e CMR-CMX Indoor/Outdoor Data Cable,Southwire,2026-11-11T20:23:20.067000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1005649564/
+Penny Recon,560520,5 ft. x 3/4 in. Sticky Back Tape,VELCRO,2026-11-11T20:17:01.207000+00:00,2,1,0,0,stale,3.0,https://www.pennyrecon.com/item/560520/
+Penny Recon,1012697621,Lina Ridge Oak 12 MIL x 7 in. W x 48 in. L Waterproof Click Lock Luxury Vinyl Plank Flooring (23.8 sq. ft./Case),Home Decorators Collection,2026-11-11T13:56:48.356000+00:00,2,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1012697621/
 Penny Recon,1012671126,"Boars Night Out Southern Thunder Rub, 11.2 Oz.",Unknown,2026-11-11T04:06:07.461000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1012671126/
 Penny Recon,1005598624,Tupelo 24 in. W x 19 in. D x 34 in. H Single Sink Bath Vanity in Midnight Blue with White Engineered Stone Top,Home Decorators Collection,2026-11-10T16:27:04.497000+00:00,1,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1005598624/
 Penny Recon,1010984022,1/2 in. x 12 in. SHOCKWAVE Impact Duty Carbide Multi-Material Drill Bit,Milwaukee,2026-11-10T11:52:20.027000+00:00,3,1,0,0,stale,3.0,https://www.pennyrecon.com/item/1010984022/
